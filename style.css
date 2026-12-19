@@ -1,0 +1,53 @@
+*{box-sizing:border-box}
+body{margin:auto;max-width:1200px;font:16px/1.5 system-ui;color:#191715;--c:#96532d;--line:1px solid #e6e2de}
+header,strong,nav,button,.head{display:flex;align-items:center;gap:12px}
+header{padding:20px 4%;border-bottom:var(--line)}
+strong{font-size:22px;letter-spacing:-1px;margin-right:auto}
+strong svg,small,summary,#status{color:var(--c)}
+header span{background:#faf1eb;color:var(--c);padding:4px 10px;border-radius:20px;font-size:14px}
+.layout{display:grid;grid-template-columns:minmax(250px,26%) 1fr}
+aside,main{padding:42px 5%;min-width:0}
+aside,footer{border-right:var(--line);padding-inline:10%}
+aside{padding-bottom:0}
+main{grid-column:2;grid-row:1 / 3}
+footer{padding-bottom:24px}
+.layout{grid-template-rows:auto 1fr}
+:focus-visible{outline:3px solid var(--c);outline-offset:2px}
+h2{font-size:18px}
+#animals{display:grid;gap:5px;margin-bottom:42px}
+button,select,textarea{font:inherit;color:inherit;background:white;padding:10px 14px;border:1px solid #ddd6cf;border-radius:8px}
+button,summary,select{cursor:pointer;font-weight:600;font-size:14px}
+button:hover,nav button[aria-pressed=true]{background:#faf1eb;color:var(--c)}
+nav button{border:none}
+button span{margin-left:auto;font-size:12px;color:#716963;font-weight:400}
+p,.head{font-size:14px;color:#655d57}
+h1{margin:4px 0 24px;letter-spacing:-.045em;font-size:clamp(31px,4vw,46px)}
+small{font-weight:650}
+#sections{border-bottom:var(--line);gap:4%}
+#sections button{padding:12px 0;border-radius:0;border-bottom:3px solid transparent}
+#sections [aria-pressed=true]{background:white;border-color:var(--c)}
+.head{justify-content:space-between;margin:24px 0 8px}
+h2,b{color:#191715}
+article{display:grid;grid-template-columns:18% 1fr auto;align-items:center;padding:20px 0;border-top:var(--line);color:#655d57;overflow-wrap:anywhere;gap:8px}
+.primary{background:var(--c);color:white;border-color:var(--c)}
+.primary:hover{background:#713c21;color:white}
+dialog{border:none;border-radius:16px;padding:28px;width:min(400px,94%)}
+dialog::backdrop{background:#19171566}
+label,label>*{display:block;width:100%;margin:8px 0 20px}
+form button{display:inline-block}
+@media(max-width:760px){
+.layout{display:flex;flex-direction:column}
+aside{display:contents}
+aside h2,#animals span{display:none}
+#animals{display:flex;margin:16px 4% 0;flex-wrap:wrap}
+#animals button{padding:10px 4px;gap:4px;font-size:14px}
+footer{border:none;padding:0 4% 20px}
+main{padding:24px 4%}
+header{flex-wrap:wrap;gap:6px}
+header span{order:3}
+strong{font-size:18px}
+button,#sections button{font-size:14px}
+#sections{flex-wrap:wrap;gap:4px;justify-content:space-between}
+article{grid-template-columns:1fr auto;padding:14px 0;gap:2px}
+article small{grid-column:1/-1}
+}
